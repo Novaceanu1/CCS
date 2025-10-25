@@ -1,11 +1,7 @@
-import React, {useEffect} from 'react';
+import React from 'react';
 import Header from "./components/Header.jsx";
 
 function App() {
-
-useEffect(()=>{
-    console.log("render");
-},[])
 
 
 
